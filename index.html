@@ -1315,7 +1315,7 @@
 
     /* ── CERTIFICATIONS ── */
     .certs-section { padding-top: 30px; }
-    .certs-grid { display: flex; justify-content: center; }
+    .certs-grid { display: flex; flex-direction: column; align-items: center; gap: 24px; }
 
     .cert-card {
       position: relative;
@@ -1660,7 +1660,7 @@
   <section class="featured-build certs-section" id="certifications">
     <div class="build-section-eyebrow">Credentials</div>
     <h2 class="build-section-title">Certifications</h2>
-    <p class="briefings-desc">Industry credentials that validate my foundation across the core domains of information security.</p>
+    <p class="briefings-desc">Industry credentials that validate my foundation across information security and AI governance.</p>
 
     <div class="certs-grid">
       <article class="cert-card" id="cert-card-isc2">
@@ -1721,6 +1721,67 @@
             <a class="btn-repo" href="https://www.isc2.org/certifications/cc" target="_blank" rel="noopener">
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>
               About the Credential
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <article class="cert-card" id="cert-card-securiti">
+        <div class="cert-card-inner">
+          <div class="cert-top">
+            <div class="cert-emblem" aria-hidden="true">
+              <svg width="58" height="58" viewBox="0 0 58 58" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <linearGradient id="sgGrad" x1="8" y1="6" x2="50" y2="52" gradientUnits="userSpaceOnUse">
+                    <stop stop-color="#5cc2b8"/>
+                    <stop offset="1" stop-color="#a6ce4e"/>
+                  </linearGradient>
+                </defs>
+                <path d="M29 4 50 16 50 40 29 52 8 40 8 16 Z" fill="url(#sgGrad)" fill-opacity="0.1" stroke="url(#sgGrad)" stroke-width="2.5" stroke-linejoin="round"/>
+                <text x="29" y="35" text-anchor="middle" font-family="Inter, sans-serif" font-size="15" font-weight="800" letter-spacing="-0.5" fill="#e6edf3">AI</text>
+              </svg>
+            </div>
+            <div class="cert-head">
+              <div class="cert-status"><span class="cert-dot"></span>Securiti Certified &middot; 2026</div>
+              <h3 class="cert-title">AI Security &amp; Governance</h3>
+              <div class="cert-issuer">Securiti Education</div>
+            </div>
+          </div>
+
+          <div class="cert-meta">
+            <div class="cert-meta-item">
+              <div class="cert-meta-val">1.5</div>
+              <div class="cert-meta-lbl">CPE Credits</div>
+            </div>
+            <div class="cert-meta-item">
+              <div class="cert-meta-val">2026</div>
+              <div class="cert-meta-lbl">Issued</div>
+            </div>
+            <div class="cert-meta-item">
+              <div class="cert-meta-val">Securiti</div>
+              <div class="cert-meta-lbl">Issued By</div>
+            </div>
+            <div class="cert-meta-item">
+              <div class="cert-meta-val">Course</div>
+              <div class="cert-meta-lbl">Certificate</div>
+            </div>
+          </div>
+
+          <div class="cert-domains-label">Covers</div>
+          <div class="cert-domains">
+            <span class="cert-domain">Generative AI</span>
+            <span class="cert-domain">Global AI Laws</span>
+            <span class="cert-domain">Compliance Obligations</span>
+            <span class="cert-domain">AI Risk Management</span>
+            <span class="cert-domain">AI Governance Frameworks</span>
+          </div>
+
+          <div style="font-size:0.66rem;color:var(--text-faint);letter-spacing:0.03em;word-break:break-all;margin-bottom:22px;">Credential ID &middot; 150F9A3B7-150F97EFE-14AC7A73D</div>
+
+          <div class="cert-cta-row">
+            <a class="btn-launch" href="securiti-ai-governance-certificate.pdf" target="_blank" rel="noopener">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+              View Certificate
             </a>
           </div>
         </div>
@@ -1964,6 +2025,11 @@
             <div class="edu-school-full">ISC2 — International Information System Security Certification Consortium</div>
             <div class="edu-degree">Credential No. 4261326</div>
             <div class="edu-date">Issued 2026 · Valid through 2029 · ANAB accredited</div>
+          </div>
+          <div class="edu-card" style="margin-top:10px">
+            <div class="edu-school">AI Security &amp; Governance</div>
+            <div class="edu-school-full">Securiti Education</div>
+            <div class="edu-date">Issued December 2026 · 1.5 CPE credits</div>
           </div>
           <div class="edu-card" style="margin-top:10px">
             <div class="edu-school">CompTIA Security+</div>
